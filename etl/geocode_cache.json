@@ -2719,6 +2719,11 @@
   "lat": 47.497879,
   "lon": 19.040238
  },
+ "1041 Budapest 04. ker., István út 14.": {
+  "geoApprox": false,
+  "lat": 47.562193,
+  "lon": 19.089759
+ },
  "1041 Budapest 04. ker., KIRÁLY UTCA 19-21.": {
   "geoApprox": false,
   "lat": 47.561624,
@@ -8200,6 +8205,11 @@
   "lon": 19.040898
  },
  "1114 Budapest 11. ker., ULÁSZLÓ UTCA 32-36.": {
+  "geoApprox": false,
+  "lat": 47.473952,
+  "lon": 19.040898
+ },
+ "1114 Budapest 11. ker., Ulászló u. 32-36.": {
   "geoApprox": false,
   "lat": 47.473952,
   "lon": 19.040898
@@ -23004,6 +23014,11 @@
   "lat": 47.350884,
   "lon": 19.629807
  },
+ "2214 Pánd, Szilassy u. 1/B.": {
+  "geoApprox": false,
+  "lat": 47.350884,
+  "lon": 19.629807
+ },
  "2214 Pánd, Szilassy u. 162/1 1/b.": {
   "geoApprox": true,
   "lat": 47.350732,
@@ -33909,6 +33924,11 @@
   "geoApprox": true,
   "lat": 47.884822,
   "lon": 19.545099
+ },
+ "3047 Buják, Deréksor út 10-1.": {
+  "geoApprox": false,
+  "lat": 47.885,
+  "lon": 19.542452
  },
  "3047 Buják, Glatz O. út 5.": {
   "geoApprox": true,
@@ -55647,6 +55667,11 @@
   "lat": 47.951829,
   "lon": 22.313652
  },
+ "4700 Mátészalka, Kölcsey tér 3.": {
+  "geoApprox": false,
+  "lat": 47.955255,
+  "lon": 22.321388
+ },
  "4700 Mátészalka, Kölcsey u. 12.": {
   "geoApprox": false,
   "lat": 47.95348,
@@ -68687,6 +68712,11 @@
   "geoApprox": false,
   "lat": 46.266004,
   "lon": 19.2202
+ },
+ "6445 Borota, Szent István u. 43.": {
+  "geoApprox": false,
+  "lat": 46.26367,
+  "lon": 19.224395
  },
  "6446 Rém, MÁJUS 1. UTCA 19/a": {
   "geoApprox": false,
