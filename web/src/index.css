@@ -1569,6 +1569,8 @@ html[data-internal] .no-internal { display: none !important; }
   fill: var(--bg-panel); stroke: var(--line-strong); stroke-width: 0.8;
   cursor: pointer; transition: fill 120ms;
 }
+/* the name layer never takes a click: it goes to the outline under it */
+.countypicker__label { pointer-events: none; }
 .countypicker__county text {
   font-size: 8px; fill: var(--ink-faint); pointer-events: none;
   text-transform: uppercase; letter-spacing: 0.04em;
@@ -2912,7 +2914,7 @@ body:has(.tp-rail) .tp-map svg { margin-top: 0; }
 @media (max-width: 700px) { .cross-card--row { grid-template-columns: 1fr; } }
 .cross-card h3 { font: 600 16px var(--font-display); margin: 0 0 8px; }
 .cross-card p { color: var(--ink-dim); line-height: 1.55; margin: 0 0 12px; }
-.cross-card__big { display: flex; align-items: baseline; gap: 12px; }
+.cross-card__big { display: flex; align-items: center; gap: 12px; }
 .cross-card__big b { font: 800 40px var(--font-display); color: var(--alert); line-height: 1; }
 .cross-card__big span { color: var(--ink-dim); font-size: 14px; }
 .cross-card__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 5px; }
@@ -4212,6 +4214,9 @@ body:has(.tp-rail) section[id] { scroll-margin-top: calc(var(--topnav-h, 56px) +
 .balance__keyrow .tchart__legend { margin: 0; }
 .balance__source { margin-left: auto; font-size: 12.5px; color: var(--ink-faint); white-space: nowrap; }
 .balance__meta { justify-content: flex-end; }
+
+/* a table wider than its column scrolls inside its own box, not the page */
+.table-wrap { overflow-x: auto; max-width: 100%; }
 
 /* sources S-V: waiting lists, communities, hospitals, next door */
 .source-table { max-height: 520px; overflow: auto; }
