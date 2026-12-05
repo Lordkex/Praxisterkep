@@ -1,71 +1,71 @@
 {
  "schemaVersion": 1,
- "month": "2026-11",
- "finished": "2026-11-20T11:55:54+00:00",
+ "month": "2026-12",
+ "finished": "2026-12-05T14:16:06+00:00",
  "steps": [
   {
    "name": "eeszt",
    "label": "EESZT master registers",
-   "status": "ok",
-   "note": "eeszt.json, registers of 2026-10-18 — NOT refreshed today: neak_finszolg 2026-10-18 (33 d), euszolg 2026-10-18 (33 d), euszolg_engedely 2026-10-18 (33 d), neak_finszolg_ext 2026-10-18 (33 d), gyse_forgalmazo 2026-10-18 (33 d)",
+   "status": "failed",
+   "note": "RuntimeError: neak_finszolg: the download failed (NEAK_FINSZOLG.NEAK_FINSZOLG.K page 0 failed after retries: 404 Client Error: Not Found for url: https://www.eeszt.gov.hu/torzspublikacio-portlet/rest/torzsvizualizacio/getEntity?entityId=NEAK_FINSZOLG.NEAK_FINSZOLG.K&page=0&size=500) and the newest archived register is 2026-10-18, 48 days old",
    "output": "data/eeszt.json",
-   "outputWritten": "2026-11-20T11:41:59+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "dental_extra",
    "label": "dental services outside the districts",
-   "status": "ok",
-   "note": "dental_extra.json",
+   "status": "skipped",
+   "note": "needs eeszt",
    "output": "data/dental_extra.json",
-   "outputWritten": "2026-11-20T11:42:00+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "crosscheck",
    "label": "cross-check of the unpaired records",
-   "status": "ok",
-   "note": "crosscheck.json",
+   "status": "skipped",
+   "note": "needs eeszt",
    "output": "data/crosscheck.json",
-   "outputWritten": "2026-11-20T11:42:06+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "providers",
    "label": "provider register",
-   "status": "ok",
-   "note": "providers.json, 6977 providers",
+   "status": "skipped",
+   "note": "needs eeszt",
    "output": "data/providers.json",
-   "outputWritten": "2026-11-20T11:42:08+00:00"
+   "outputWritten": "2026-12-05T14:06:00+00:00"
   },
   {
    "name": "gyse",
    "label": "medical-aid retailers",
-   "status": "ok",
-   "note": "gyse.json, 1454 premises",
+   "status": "skipped",
+   "note": "needs eeszt",
    "output": "data/gyse.json",
-   "outputWritten": "2026-11-20T11:42:08+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "operating",
    "label": "operating level",
-   "status": "ok",
-   "note": "operating.json, 1 without a licence",
+   "status": "skipped",
+   "note": "needs eeszt, crosscheck, providers",
    "output": "data/operating.json",
-   "outputWritten": "2026-11-20T11:42:10+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "officialmap",
    "label": "NEAK's own provider link",
-   "status": "ok",
-   "note": "officialmap.json, 9 differences",
+   "status": "skipped",
+   "note": "needs operating",
    "output": "data/officialmap.json",
-   "outputWritten": "2026-11-20T11:42:11+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "referral",
    "label": "referral master list",
    "status": "ok",
-   "note": "referral.json, 35 codes left, 39 entered",
+   "note": "referral.json, 23 codes left, 27 entered",
    "output": "data/referral.json",
-   "outputWritten": "2026-11-20T11:42:36+00:00"
+   "outputWritten": "2026-12-05T14:11:01+00:00"
   },
   {
    "name": "pharmacy",
@@ -73,15 +73,15 @@
    "status": "ok",
    "note": "pharmacy.json, 3205 pharmacies",
    "output": "data/pharmacy.json",
-   "outputWritten": "2026-11-20T11:42:36+00:00"
+   "outputWritten": "2026-12-05T14:11:03+00:00"
   },
   {
    "name": "licence_history",
    "label": "unit age from the licence snapshots",
-   "status": "ok",
-   "note": "licence_history.json, 7 snapshots, 4588 services under a unit newer than the window",
+   "status": "skipped",
+   "note": "needs eeszt, providers",
    "output": "data/licence_history.json",
-   "outputWritten": "2026-11-20T11:42:39+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "specialist",
@@ -89,15 +89,15 @@
    "status": "ok",
    "note": "specialist.json",
    "output": "data/specialist.json",
-   "outputWritten": "2026-11-20T11:42:41+00:00"
+   "outputWritten": "2026-12-05T14:11:04+00:00"
   },
   {
    "name": "vedono",
    "label": "health-visitor branch",
-   "status": "ok",
-   "note": "vedono.json, 5023 services",
+   "status": "skipped",
+   "note": "needs eeszt",
    "output": "data/vedono.json",
-   "outputWritten": "2026-11-20T11:42:42+00:00"
+   "outputWritten": "2026-12-05T14:06:00+00:00"
   },
   {
    "name": "access",
@@ -105,7 +105,7 @@
    "status": "ok",
    "note": "access.json",
    "output": "data/access.json",
-   "outputWritten": "2026-11-20T11:42:45+00:00"
+   "outputWritten": "2026-12-05T14:11:07+00:00"
   },
   {
    "name": "risk",
@@ -113,7 +113,7 @@
    "status": "ok",
    "note": "risk.json",
    "output": "data/risk.json",
-   "outputWritten": "2026-11-20T11:43:06+00:00"
+   "outputWritten": "2026-12-05T14:11:25+00:00"
   },
   {
    "name": "ksh_age",
@@ -121,7 +121,7 @@
    "status": "ok",
    "note": "age.json",
    "output": "data/age.json",
-   "outputWritten": "2026-11-20T11:43:09+00:00"
+   "outputWritten": "2026-12-05T14:11:25+00:00"
   },
   {
    "name": "census",
@@ -129,7 +129,7 @@
    "status": "ok",
    "note": "census.json, 3177 settlements",
    "output": "data/census.json",
-   "outputWritten": "2026-11-20T11:43:12+00:00"
+   "outputWritten": "2026-12-05T14:11:26+00:00"
   },
   {
    "name": "centroids",
@@ -137,31 +137,31 @@
    "status": "ok",
    "note": "settlements.geojson",
    "output": "data/geo/settlements.geojson",
-   "outputWritten": "2026-11-20T11:43:12+00:00"
+   "outputWritten": "2026-12-05T14:11:26+00:00"
   },
   {
    "name": "emergency",
    "label": "on-call and emergency points",
-   "status": "ok",
-   "note": "emergency.json",
+   "status": "skipped",
+   "note": "needs eeszt",
    "output": "data/emergency.json",
-   "outputWritten": "2026-11-20T11:43:14+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "roads",
    "label": "road graph",
-   "status": "ok",
-   "note": "road_graph.npz from hungary-261119.osm.pbf",
+   "status": "failed",
+   "note": "ConnectionError: HTTPSConnectionPool(host='download.geofabrik.de', port=443): Max retries exceeded with url: /europe/hungary/hungary-latest.osm.pbf (Caused by NewConnectionError(\"HTTPSConnection(host='download.geofabrik.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "output": "data/geo/road_graph.npz",
-   "outputWritten": "2026-11-20T11:46:03+00:00"
+   "outputWritten": null
   },
   {
    "name": "traveltime",
    "label": "driving times",
-   "status": "ok",
-   "note": "traveltime.json",
+   "status": "skipped",
+   "note": "needs roads, emergency, gyse",
    "output": "data/traveltime.json",
-   "outputWritten": "2026-11-20T11:46:12+00:00"
+   "outputWritten": "2026-12-05T14:06:00+00:00"
   },
   {
    "name": "survival",
@@ -169,7 +169,7 @@
    "status": "ok",
    "note": "survival.json",
    "output": "data/survival.json",
-   "outputWritten": "2026-11-20T11:46:13+00:00"
+   "outputWritten": "2026-12-05T14:11:27+00:00"
   },
   {
    "name": "forecast",
@@ -177,7 +177,7 @@
    "status": "ok",
    "note": "forecast.json",
    "output": "data/forecast.json",
-   "outputWritten": "2026-11-20T11:46:13+00:00"
+   "outputWritten": "2026-12-05T14:11:28+00:00"
   },
   {
    "name": "coverage",
@@ -185,63 +185,63 @@
    "status": "ok",
    "note": "coverage.json",
    "output": "data/coverage.json",
-   "outputWritten": "2026-11-20T11:46:14+00:00"
+   "outputWritten": "2026-12-05T14:11:29+00:00"
   },
   {
    "name": "transit",
    "label": "public-transport reach",
-   "status": "ok",
-   "note": "transit.json, feed 01742.20261120",
+   "status": "skipped",
+   "note": "needs traveltime",
    "output": "data/transit.json",
-   "outputWritten": "2026-11-20T11:46:35+00:00"
+   "outputWritten": "2026-12-05T14:06:00+00:00"
   },
   {
    "name": "composite",
    "label": "composite index",
-   "status": "ok",
-   "note": "composite.json",
+   "status": "skipped",
+   "note": "needs traveltime, transit",
    "output": "data/composite.json",
-   "outputWritten": "2026-11-20T11:46:50+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "clusters",
    "label": "care deserts",
-   "status": "ok",
-   "note": "clusters.json",
+   "status": "skipped",
+   "note": "needs composite",
    "output": "data/clusters.json",
-   "outputWritten": "2026-11-20T11:46:50+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "tenure",
    "label": "how long districts have been filled",
    "status": "ok",
-   "note": "tenure.json, 25 dental and 21 GP snapshots",
+   "note": "tenure.json, 26 dental and 22 GP snapshots",
    "output": "data/tenure.json",
-   "outputWritten": "2026-11-20T11:46:51+00:00"
+   "outputWritten": "2026-12-05T14:11:30+00:00"
   },
   {
    "name": "fluctuation",
    "label": "physician turnover from the archive",
    "status": "ok",
-   "note": "fluctuation.json, 440 GP and 271 dental changes in the last year",
+   "note": "fluctuation.json, 452 GP and 296 dental changes in the last year",
    "output": "data/fluctuation.json",
-   "outputWritten": "2026-11-20T11:46:52+00:00"
+   "outputWritten": "2026-12-05T14:11:31+00:00"
   },
   {
    "name": "changes",
    "label": "month-to-month and year-to-year changes",
    "status": "ok",
-   "note": "changes.json, 6 GP and 7 dental month pairs",
+   "note": "changes.json, 7 GP and 8 dental month pairs",
    "output": "data/changes.json",
-   "outputWritten": "2026-11-20T11:46:53+00:00"
+   "outputWritten": "2026-12-05T14:11:31+00:00"
   },
   {
    "name": "nonterritorial",
    "label": "GP practices without a district obligation",
    "status": "ok",
-   "note": "nonterritorial.json, TN 173 -> 76 (2019-03 -> 2026-11)",
+   "note": "nonterritorial.json, TN 173 -> 76 (2019-03 -> 2026-12)",
    "output": "data/nonterritorial.json",
-   "outputWritten": "2026-11-20T11:47:11+00:00"
+   "outputWritten": "2026-12-05T14:11:45+00:00"
   },
   {
    "name": "mortality",
@@ -249,7 +249,7 @@
    "status": "ok",
    "note": "mortality.json, 2024, 197 járás",
    "output": "data/mortality.json",
-   "outputWritten": "2026-11-20T11:47:13+00:00"
+   "outputWritten": "2026-12-05T14:11:47+00:00"
   },
   {
    "name": "eurostat",
@@ -257,7 +257,7 @@
    "status": "ok",
    "note": "eurostat.json, 2011–2023",
    "output": "data/eurostat.json",
-   "outputWritten": "2026-11-20T11:47:13+00:00"
+   "outputWritten": "2026-12-05T14:11:47+00:00"
   },
   {
    "name": "europe",
@@ -265,23 +265,23 @@
    "status": "ok",
    "note": "europe.json + geo/europe.json, 49 indicators, 250 regions",
    "output": "data/europe.json",
-   "outputWritten": "2026-11-20T11:47:14+00:00"
+   "outputWritten": "2026-12-05T14:11:48+00:00"
   },
   {
    "name": "territorial",
    "label": "income, births, migration (KSH TIMEA)",
-   "status": "ok",
-   "note": "territorial.json, 3154 settlements, 2012–2025",
+   "status": "failed",
+   "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "output": "data/territorial.json",
-   "outputWritten": "2026-11-20T11:53:08+00:00"
+   "outputWritten": "2026-12-05T14:06:00+00:00"
   },
   {
    "name": "jobseekers",
    "label": "registered jobseekers (NFSZ)",
-   "status": "ok",
-   "note": "jobseekers.json, 3177 settlements, latest 2026-10",
+   "status": "failed",
+   "note": "SSLError: HTTPSConnectionPool(host='nfsz.munka.hu', port=443): Max retries exceeded with url: /common/service/requestparser (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
    "output": "data/jobseekers.json",
-   "outputWritten": "2026-11-20T11:55:18+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "grants",
@@ -289,23 +289,47 @@
    "status": "ok",
    "note": "grants.json, gp 491, dental 151",
    "output": "data/grants.json",
-   "outputWritten": "2026-11-20T11:55:48+00:00"
+   "outputWritten": "2026-12-05T14:15:05+00:00"
+  },
+  {
+   "name": "waitlist",
+   "label": "surgical waiting lists (NEAK)",
+   "status": "failed",
+   "note": "ConnectTimeout: HTTPSConnectionPool(host='jogviszony.neak.gov.hu', port=443): Max retries exceeded with url: /varolista_pub/varolistak-hosszanak-lekerdezese/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='jogviszony.neak.gov.hu', port=443) at 0x71c25d89bd10>, 'Connection to jogviszony.neak.gov.hu timed out. (connect timeout=60)'))",
+   "output": "data/waitlist.json",
+   "outputWritten": "2026-12-05T14:06:00+00:00"
+  },
+  {
+   "name": "hospital_access",
+   "label": "hospital access in Europe (Eurostat GISCO)",
+   "status": "skipped",
+   "note": "needs traveltime",
+   "output": "data/hospital_access.json",
+   "outputWritten": "2026-12-05T14:05:59+00:00"
+  },
+  {
+   "name": "neighbours",
+   "label": "missing primary care next door (ÚDZS)",
+   "status": "ok",
+   "note": "neighbours.json, Slovakia 2026-01-01",
+   "output": "data/neighbours.json",
+   "outputWritten": "2026-12-05T14:16:06+00:00"
   },
   {
    "name": "settlements",
    "label": "settlement profiles",
-   "status": "ok",
-   "note": "settlements.json",
+   "status": "skipped",
+   "note": "needs composite, traveltime, transit, clusters, gyse, vedono, territorial, jobseekers",
    "output": "data/settlements.json",
-   "outputWritten": "2026-11-20T11:55:50+00:00"
+   "outputWritten": "2026-12-05T14:06:00+00:00"
   },
   {
    "name": "county_profiles",
    "label": "county profiles",
-   "status": "ok",
-   "note": "counties.json, 20 counties",
+   "status": "skipped",
+   "note": "needs settlements, emergency",
    "output": "data/counties.json",
-   "outputWritten": "2026-11-20T11:55:51+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "district_development",
@@ -313,24 +337,57 @@
    "status": "ok",
    "note": "district_development.json, 197 districts",
    "output": "data/district_development.json",
-   "outputWritten": "2026-11-20T11:55:51+00:00"
+   "outputWritten": "2026-12-05T14:16:06+00:00"
   },
   {
    "name": "district_profiles",
    "label": "járás profiles",
-   "status": "ok",
-   "note": "districts.json, 197 districts",
+   "status": "skipped",
+   "note": "needs settlements, emergency",
    "output": "data/districts.json",
-   "outputWritten": "2026-11-20T11:55:51+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
+  },
+  {
+   "name": "communities",
+   "label": "collegial praxis communities (OKFŐ)",
+   "status": "skipped",
+   "note": "needs district_profiles",
+   "output": "data/communities.json",
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   },
   {
    "name": "outcomes",
    "label": "outcomes against vacancy",
-   "status": "ok",
-   "note": "outcomes.json + highlights.json, 197 járás, 325 pairs",
+   "status": "skipped",
+   "note": "needs territorial, jobseekers, district_profiles, county_profiles, settlements, clusters, traveltime",
    "output": "data/outcomes.json",
-   "outputWritten": "2026-11-20T11:55:54+00:00"
+   "outputWritten": "2026-12-05T14:05:59+00:00"
   }
  ],
- "failed": []
+ "failed": [
+  "eeszt",
+  "dental_extra",
+  "crosscheck",
+  "providers",
+  "gyse",
+  "operating",
+  "officialmap",
+  "licence_history",
+  "vedono",
+  "emergency",
+  "roads",
+  "traveltime",
+  "transit",
+  "composite",
+  "clusters",
+  "territorial",
+  "jobseekers",
+  "waitlist",
+  "hospital_access",
+  "settlements",
+  "county_profiles",
+  "district_profiles",
+  "communities",
+  "outcomes"
+ ]
 }
